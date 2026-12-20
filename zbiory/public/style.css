@@ -1,0 +1,342 @@
+:root {
+  --tlo: #f7f6f2;
+  --karta: #ffffff;
+  --tekst: #1f2328;
+  --drugi: #5a6169;
+  --linia: #d9d5cc;
+  --akcent: #27506b;
+  --akcent-tlo: #e7eef3;
+  --brak: #8a6d3b;
+  --brak-tlo: #f6efdf;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--tlo);
+  color: var(--tekst);
+  font: 16px/1.55 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--akcent); }
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--karta);
+  padding: 8px 12px;
+}
+.skip:focus { left: 8px; top: 8px; }
+
+.naglowek {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: flex-end;
+  justify-content: space-between;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 16px 16px;
+  border-bottom: 1px solid var(--linia);
+}
+
+.naglowek-tekst { min-width: 0; }
+
+h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+.podtytul {
+  margin: 0;
+  color: var(--drugi);
+  font-size: 0.95rem;
+}
+
+.jezyk { display: flex; gap: 6px; }
+
+.jezyk button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border: 1px solid var(--linia);
+  border-radius: 999px;
+  background: var(--karta);
+  color: var(--tekst);
+  cursor: pointer;
+}
+
+.jezyk button.wybrany {
+  background: var(--akcent);
+  border-color: var(--akcent);
+  color: #fff;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.komunikat {
+  margin: 0 0 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--brak);
+  border-radius: 8px;
+  background: var(--brak-tlo);
+  color: var(--brak);
+}
+
+.sekcja-tytul {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+/* --- podsumowanie liczb --- */
+
+.podsumowanie { margin: 0 0 24px; }
+
+.liczby {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.liczba {
+  background: var(--karta);
+  border: 1px solid var(--linia);
+  border-radius: 10px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.liczba dt {
+  color: var(--drugi);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.liczba dd { margin: 2px 0 0; }
+
+.liczba-wartosc {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.liczba-uwaga {
+  display: block;
+  margin-top: 2px;
+  color: var(--drugi);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+/* --- slupki rozmiaru --- */
+
+.slupki-sekcja { margin: 0 0 28px; }
+
+.slupki-opis {
+  margin: -4px 0 10px;
+  color: var(--drugi);
+  font-size: 0.85rem;
+}
+
+.slupki {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.slupek {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 10px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.slupek-nazwa {
+  grid-column: 1 / -1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.slupek-tor {
+  grid-column: 1;
+  height: 12px;
+  background: var(--akcent-tlo);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.slupek-pasek {
+  display: block;
+  height: 100%;
+  background: var(--akcent);
+  border-radius: 4px;
+}
+
+.slupek-wartosc {
+  grid-column: 2;
+  color: var(--drugi);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* --- grupy i karty --- */
+
+.grupa { margin: 0 0 28px; }
+
+.grupa-liczba { color: var(--drugi); font-weight: 400; }
+
+.grupa-opis {
+  margin: -4px 0 10px;
+  color: var(--drugi);
+  font-size: 0.9rem;
+}
+
+details.grupa-przygotowaniu {
+  border: 1px dashed var(--linia);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: transparent;
+}
+
+details.grupa-przygotowaniu summary {
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+details.grupa-przygotowaniu[open] summary { margin-bottom: 6px; }
+
+details.grupa-przygotowaniu .grupa-opis { margin: 2px 0 10px; }
+
+.siatka {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .siatka { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.karta {
+  background: var(--karta);
+  border: 1px solid var(--linia);
+  border-radius: 10px;
+  padding: 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.karta h2 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.karta h2 a { text-decoration: none; }
+.karta h2 a:hover, .karta h2 a:focus { text-decoration: underline; }
+
+.opis {
+  margin: 6px 0 12px;
+  color: var(--drugi);
+  font-size: 0.93rem;
+}
+
+.pola {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px 14px;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.pole { min-width: 0; }
+
+.pole dt {
+  margin: 0;
+  color: var(--drugi);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.pole dd {
+  margin: 1px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.szczegoly { margin-top: 10px; font-size: 0.85rem; }
+.szczegoly summary { cursor: pointer; color: var(--drugi); }
+.szczegoly ul { margin: 6px 0 0; padding-left: 18px; }
+.szczegoly li { margin: 2px 0; }
+
+/* --- odswiezanie na zywo: nowe zbiory i znacznik braku w API --- */
+
+.grupa-nowe .lista-nowe {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+}
+
+.lista-nowe li { margin: 2px 0; overflow-wrap: anywhere; }
+
+.znacznik {
+  display: inline-block;
+  margin: 2px 0 8px;
+  padding: 2px 8px;
+  border: 1px solid var(--brak);
+  border-radius: 999px;
+  background: var(--brak-tlo);
+  color: var(--brak);
+  font-size: 0.78rem;
+}
+
+/* --- braki kart na dole --- */
+
+.braki {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--linia);
+  color: var(--drugi);
+  font-size: 0.9rem;
+}
+
+.braki-wstep { margin: 0 0 8px; }
+
+.braki ul { margin: 0; padding-left: 18px; }
+.braki li { margin: 2px 0; }
+
+.stopka {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px 16px 32px;
+  border-top: 1px solid var(--linia);
+  color: var(--drugi);
+  font-size: 0.85rem;
+}
+.stopka p { margin: 4px 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .karta { transition: border-color 120ms ease; }
+  .karta:hover { border-color: var(--akcent); }
+}

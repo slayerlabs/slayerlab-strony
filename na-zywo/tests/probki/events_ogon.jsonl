@@ -1,0 +1,3 @@
+0, "metrics": {"loss": 3.4}}
+{"kind": "update", "updates": 64800, "metrics": {"loss": 3.2510364294052123, "tokens_per_second": 504190.0}}
+{"kind": "update", "updates": 64820, "metrics": {"loss": 3.3253374695777893}}

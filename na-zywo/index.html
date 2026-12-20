@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <!-- Strona działa w ramce Hugging Face: odnośniki muszą otwierać nową kartę. -->
+  <base target="_blank">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlayerLab na żywo</title>
+  <meta name="description" content="Co SlayerLab publikuje na Hugging Face teraz: ostatnie zmiany, treningi, arena, pobrania.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#glowna" target="_self">Przejdź do treści</a>
+  <header class="naglowek">
+    <div class="naglowek-tekst">
+      <h1>SlayerLab na żywo</h1>
+      <p class="podtytul" id="podtytul"></p>
+    </div>
+    <div class="jezyk" role="group" aria-label="Język strony">
+      <button type="button" id="jezyk-pl" class="wybrany" aria-pressed="true">Polski</button>
+      <button type="button" id="jezyk-en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <main id="glowna">
+    <section class="sekcja" id="sekcja-ostatni" aria-labelledby="h-ostatni">
+      <p class="ostatni-ruch" id="ostatni-ruch">…</p>
+    </section>
+
+    <section class="sekcja" id="sekcja-os" aria-labelledby="h-os">
+      <h2 id="h-os"></h2>
+      <div class="os" id="os"></div>
+      <p class="filtr" id="filtr" hidden></p>
+      <p class="zrodlo" id="zrodlo-os"></p>
+    </section>
+
+    <section class="sekcja" id="sekcja-zmiany" aria-labelledby="h-zmiany">
+      <h2 id="h-zmiany"></h2>
+      <ol class="zmiany" id="zmiany"></ol>
+      <p class="zrodlo" id="zrodlo-zmiany"></p>
+    </section>
+
+    <section class="sekcja" id="sekcja-treningi" aria-labelledby="h-treningi">
+      <h2 id="h-treningi"></h2>
+      <div class="treningi" id="treningi"></div>
+      <p class="zrodlo" id="zrodlo-treningi"></p>
+    </section>
+
+    <section class="sekcja" id="sekcja-arena" aria-labelledby="h-arena">
+      <h2 id="h-arena"></h2>
+      <div class="arena" id="arena"></div>
+      <p class="zrodlo" id="zrodlo-arena"></p>
+    </section>
+
+    <section class="sekcja" id="sekcja-pobrania" aria-labelledby="h-pobrania">
+      <h2 id="h-pobrania"></h2>
+      <ol class="pobrania" id="pobrania"></ol>
+      <p class="zrodlo" id="zrodlo-pobrania"></p>
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <p id="aktualizacja"></p>
+    <p id="stopka-tekst"></p>
+    <p id="stopka-autor"></p>
+    <p><a href="https://github.com/adgr3" rel="noopener">github.com/adgr3</a> · <a href="https://huggingface.co/adegier" rel="noopener">huggingface.co/adegier</a> · <a href="https://github.com/slayerlabs/slayerlab-strony" rel="noopener">Kod strony / Source code</a></p>
+    <p id="stopka-linki"></p>
+    <p><a href="https://huggingface.co/SlayerLab" rel="noopener">huggingface.co/SlayerLab</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

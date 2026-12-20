@@ -1,0 +1,6 @@
+[
+  { "benchmark": "IFEval", "date": "2026-11-23", "score": 55.3 },
+  { "benchmark": "ARC-Challenge", "date": "2026-12-01", "score": 58.1 },
+  { "benchmark": "IFEval", "date": "2026-12-10", "score": 66.5 },
+  { "brak": "pola" }
+]

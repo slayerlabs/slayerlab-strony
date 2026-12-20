@@ -1,0 +1,20 @@
+[
+  {
+    "id": "wrobel-rl-02",
+    "name": "Wrobel-1.7B-RL-02",
+    "hf_repo": "SlayerLab/Wrobel-1.7B-SFT",
+    "is_reference": false,
+    "metrics": { "ifeval": 65.99, "gpqa_diamond": 31.82, "agent_panel": null }
+  },
+  {
+    "id": "ref-bielik-11b",
+    "name": "Bielik 11B",
+    "is_reference": true,
+    "metrics": { "ifeval": 55.3, "multiblimp_pl": 99.6 }
+  },
+  {
+    "id": "slayer1b-30-11",
+    "name": "Slayer1B 30.11",
+    "is_reference": false
+  }
+]

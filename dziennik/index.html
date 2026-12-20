@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <!-- Strona działa w ramce Hugging Face: odnośniki muszą otwierać nową kartę. -->
+  <base target="_blank">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlayerLab - dziennik eksperymentów</title>
+  <meta name="description" content="Co sprawdziliśmy i co z tego wyszło: wyniki z liczbami, wnioski i nieudane eksperymenty.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#glowna" target="_self">Przejdź do treści</a>
+  <header class="naglowek">
+    <div class="naglowek-tekst">
+      <h1>Dziennik eksperymentów</h1>
+      <p class="podtytul">Co sprawdziliśmy i co z tego wyszło - także wyniki nieudane.</p>
+    </div>
+    <p class="znacznik" id="ostatnia-zmiana"></p>
+  </header>
+
+  <main id="glowna">
+    <section class="sekcja filtry" aria-labelledby="h-filtry">
+      <h2 id="h-filtry">Szukaj i filtruj</h2>
+      <div class="pola">
+        <label class="pole">
+          <span>Szukaj</span>
+          <input type="search" id="szukaj" placeholder="np. tokenizer, OCR, prawo" autocomplete="off">
+        </label>
+        <label class="pole">
+          <span>Wynik</span>
+          <select id="wynik">
+            <option value="">wszystkie</option>
+            <option value="tak">udało się</option>
+            <option value="nie">nieudane</option>
+            <option value="nie wiadomo">nie wiadomo</option>
+          </select>
+        </label>
+        <label class="pole">
+          <span>Dziedzina</span>
+          <select id="dziedzina">
+            <option value="">wszystkie</option>
+          </select>
+        </label>
+        <label class="pole pole-check">
+          <input type="checkbox" id="tylko-nieudane">
+          <span>tylko nieudane</span>
+        </label>
+      </div>
+      <p class="filtr" id="licznik" aria-live="polite"></p>
+    </section>
+
+    <section class="sekcja" aria-labelledby="h-wpisy">
+      <h2 id="h-wpisy">Wpisy</h2>
+      <ol class="wpisy" id="wpisy"></ol>
+      <p class="pusto" id="pusto" hidden>Nic nie pasuje do wyszukiwania.</p>
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <p>Każdy wpis ma pytanie, metodę, wynik z liczbą i niepewnością oraz wniosek. Liczby podane dosłownie ze źródeł.</p>
+    <p>Autor: <a href="https://github.com/adgr3" rel="noopener">adgr3 (GitHub)</a>, <a href="https://huggingface.co/adegier" rel="noopener">adegier (Hugging Face)</a>. <a href="https://github.com/slayerlabs/slayerlab-strony" rel="noopener">Kod strony / Source code</a></p>
+  </footer>
+
+  <script src="dziennik.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

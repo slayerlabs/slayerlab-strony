@@ -1,0 +1,980 @@
+{
+  "wygenerowano": "2026-12-20T10:19:10.798Z",
+  "zrodla": {
+    "lista": "https://huggingface.co/api/datasets?author=SlayerLab&full=true",
+    "usluga": "https://datasets-server.huggingface.co"
+  },
+  "zbiorow": 32,
+  "braki": {
+    "opis": 2,
+    "wiersze": 8,
+    "rozmiar_bajtow": 8,
+    "jezyki": 4,
+    "licencja": 7,
+    "zrodla": 27,
+    "zmieniono": 0,
+    "pobrania30d": 0,
+    "tokeny": 26,
+    "statystyki": 14,
+    "razem": 96
+  },
+  "zbiory": [
+    {
+      "id": "SlayerLab/Slayer1B-1.11-GQA-data",
+      "nazwa": "Slayer1B 1.11-GQA uptraining data (T2)",
+      "opis": "Slayer1B 1.11-GQA uptraining data (T2) Status: documentation and reconstruction metadata only.",
+      "wiersze": 0,
+      "rozmiar_bajtow": 0,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (per-component)",
+      "zrodla": [],
+      "zmieniono": "2026-12-03T00:35:05.000Z",
+      "pobrania30d": 70,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/Slayer1B-1.11-GQA-data",
+      "uwagi": [
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/Slayer1B-1.12-32k-data",
+      "nazwa": "Slayer1B 1.12 context-extension data (32k)",
+      "opis": "Slayer1B 1.12 context-extension data (32k) Training complete.",
+      "wiersze": 0,
+      "rozmiar_bajtow": 0,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (per-component)",
+      "zrodla": [],
+      "zmieniono": "2026-12-03T15:25:05.000Z",
+      "pobrania30d": 108,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/Slayer1B-1.12-32k-data",
+      "uwagi": [
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/Slayer1B-Dataset",
+      "nazwa": "Slayer1B Dataset",
+      "opis": "Slayer1B Dataset Arkadiusz Słota, Kacper Wikieł, Anna Sieczka, Piotr Styła, Aleksander Ogrodzki, Paweł Puzio, Marcin Kuśmierski / Fabryka AI (SlayerLab) An inventory of the data behind every Slayer1B version, from 1.00 to 1.10b-NC: sources, revisions, licences and file hashes.",
+      "wiersze": 437,
+      "rozmiar_bajtow": 78726,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-12-06T12:13:44.000Z",
+      "pobrania30d": 218,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "chunks",
+        "split": "train",
+        "przykladow": 21,
+        "kolumny": [
+          "chunk",
+          "chunk_sha256",
+          "pl_percent",
+          "positions_by_source",
+          "positions_capacity",
+          "positions_trained",
+          "slot",
+          "status",
+          "step_from",
+          "step_to",
+          "updates_done"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/Slayer1B-Dataset",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/dataset-team-submissions",
+      "nazwa": "Dataset team submissions",
+      "opis": "Dataset team submissions Openly licensed Polish and English text that the dataset team submits, one source per directory under data/.",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other",
+      "zrodla": [],
+      "zmieniono": "2026-11-07T02:47:10.000Z",
+      "pobrania30d": 460,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/dataset-team-submissions",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fdataset-team-submissions",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fdataset-team-submissions",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/english-technical-1b",
+      "nazwa": "English Technical 1B",
+      "opis": "English Technical 1B Consolidated English technical text for Slayer1B continued pretraining.",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-08T21:40:55.000Z",
+      "pobrania30d": 131,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/english-technical-1b",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fenglish-technical-1b",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fenglish-technical-1b",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/fabryka-track-polish-mix",
+      "nazwa": "Fabryka Track Polish training mix",
+      "opis": "Fabryka Track Polish training mix (100 MB/source pack) This dataset is the verified corpus pack used by track.fabryka.ai for training-pipeline tests.",
+      "wiersze": 621,
+      "rozmiar_bajtow": 374760633,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other",
+      "zrodla": [],
+      "zmieniono": "2026-09-09T17:45:16.000Z",
+      "pobrania30d": 116,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 621,
+        "kolumny": [
+          "category",
+          "chunk_bytes",
+          "chunk_index",
+          "source_bytes",
+          "source_documents",
+          "source_key",
+          "source_name",
+          "source_repo",
+          "source_revision",
+          "source_url",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/fabryka-track-polish-mix",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/fabryka-track-w-pl",
+      "nazwa": "track.fabryka.ai — oś W (byte-PPL PL)",
+      "opis": "track.fabryka.ai — oś W: polski tekst do byte-PPL Zestaw tekstów, na którym leaderboard track.fabryka.ai liczy kolumnę byte-PPL PL (pole board_pl/byte_ppl, oś W w eff-PL).",
+      "wiersze": 463,
+      "rozmiar_bajtow": 933300,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "cc-by-sa-4.0",
+      "zrodla": [],
+      "zmieniono": "2026-10-25T18:44:51.000Z",
+      "pobrania30d": 29,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "test",
+        "przykladow": 463,
+        "kolumny": [
+          "id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/fabryka-track-w-pl",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/gollem-corpus-16b-pl",
+      "nazwa": "GoLLeM Corpus v4 PL (16B tokens)",
+      "opis": "GoLLeM Corpus v4 PL — SlayerLab/gollem-corpus-16b-pl The exact pretraining corpus of the Polish base model GoLLeM v4 (250M, trained from scratch) — released before training, so the published bytes are byte-identical (sha-tied) to what the model will see.",
+      "wiersze": 19319152,
+      "rozmiar_bajtow": 32639455195,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other (per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-10-13T18:36:19.000Z",
+      "pobrania30d": 409,
+      "polubienia": 1,
+      "tokeny": {
+        "tekst": "16.58B unique tokens",
+        "cytat": "…x with per-record provenance this time. 16.58B unique tokens (GoLLeM V32k tokeni…"
+      },
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 439952,
+        "kolumny": [
+          "document_id",
+          "is_share_alike",
+          "license",
+          "n_tokens_v32k",
+          "provenance",
+          "register",
+          "source_id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/gollem-corpus-16b-pl",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/gollem-corpus-2b-pl",
+      "nazwa": "GoLLeM Corpus 2B PL",
+      "opis": "GoLLeM Corpus 2B PL Dokładny korpus treningowy polskiego modelu bazowego SlayerLab/GoLLeM-110M-PL-v3 (oraz v2) — ten sam zbiór, po którym model przeszedł dwie epoki.",
+      "wiersze": 2804185,
+      "rozmiar_bajtow": 3039074157,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "cc-by-sa-4.0",
+      "zrodla": [],
+      "zmieniono": "2026-08-31T20:54:39.000Z",
+      "pobrania30d": 141,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 1674100,
+        "kolumny": [
+          "id",
+          "n_tokens",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/gollem-corpus-2b-pl",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/gollem-ui-mirror",
+      "nazwa": "gollem-ui-mirror",
+      "opis": null,
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [],
+      "licencja": null,
+      "zrodla": [],
+      "zmieniono": "2026-09-28T14:26:40.000Z",
+      "pobrania30d": 98,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/gollem-ui-mirror",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fgollem-ui-mirror",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fgollem-ui-mirror",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/gollem-v5-arcmix-9b",
+      "nazwa": "GoLLeM-v5 ARC-MIX 9.4B (EN)",
+      "opis": "GoLLeM-v5 ARC-MIX 9.4B (EN) An English pretraining corpus for the GoLLeM-v5 tiny-LM efficiency track (Glint Tiny-ML Leaderboard).",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": null,
+      "zrodla": [
+        "SlayerLab/minimal-en-corpus-5b",
+        "HuggingFaceFW/fineweb-edu",
+        "mlfoundations/dclm-baseline-1.0-parquet",
+        "open-web-math/open-web-math",
+        "HuggingFaceTB/finemath"
+      ],
+      "zmieniono": "2026-09-24T04:31:59.000Z",
+      "pobrania30d": 29,
+      "polubienia": 2,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/gollem-v5-arcmix-9b",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fgollem-v5-arcmix-9b",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fgollem-v5-arcmix-9b",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/gollem-v5-expand",
+      "nazwa": "gollem-v5-expand",
+      "opis": null,
+      "wiersze": 0,
+      "rozmiar_bajtow": 0,
+      "jezyki": [],
+      "licencja": null,
+      "zrodla": [],
+      "zmieniono": "2026-09-22T17:55:10.000Z",
+      "pobrania30d": 43,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/gollem-v5-expand",
+      "uwagi": [
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/hplt-v3-pl-cleaned",
+      "nazwa": "HPLT v3 Polish — Cleaned & PII-Gated",
+      "opis": "HPLT v3 Polish — Cleaned & PII-Gated Oczyszczony, polski podzbiór korpusu web HPLT v3, przygotowany jako materiał pretreningowy.",
+      "wiersze": 11446492,
+      "rozmiar_bajtow": 12329170670,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other (hplt-v3-derived)",
+      "zrodla": [],
+      "zmieniono": "2026-08-18T19:18:28.000Z",
+      "pobrania30d": 193,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 2826566,
+        "kolumny": [
+          "added",
+          "author",
+          "created",
+          "id",
+          "license",
+          "source",
+          "text",
+          "token_count"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/hplt-v3-pl-cleaned",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/hutnictwo-gornictwo-spawalnictwo-preview",
+      "nazwa": "Przemysł hutniczy / górnictwo / spawalnictwo (EN) — public preview",
+      "opis": "Przemysł hutniczy / górnictwo / spawalnictwo (EN) — public preview Public sample of a private corpus (1 024 358 736 tokens, 59 829 documents): SlayerLab/hutnictwo-gornictwo-spawalnictwo.",
+      "wiersze": 1897,
+      "rozmiar_bajtow": 36385456,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-14T09:08:58.000Z",
+      "pobrania30d": 48,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 1897,
+        "kolumny": [
+          "author",
+          "domain",
+          "id",
+          "license",
+          "source",
+          "source_id",
+          "text",
+          "token_count"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/hutnictwo-gornictwo-spawalnictwo-preview",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/lojban-master",
+      "nazwa": "Lojban Master Corpus",
+      "opis": "Lojban Master Corpus Rights review in progress.",
+      "wiersze": 542401,
+      "rozmiar_bajtow": 19803020,
+      "jezyki": [
+        "jbo"
+      ],
+      "licencja": "other",
+      "zrodla": [],
+      "zmieniono": "2026-07-26T13:16:40.000Z",
+      "pobrania30d": 40,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 542401,
+        "kolumny": [
+          "source",
+          "text",
+          "word_count"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/lojban-master",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/minimal-en-corpus-2.5b",
+      "nazwa": "Minimal EN Corpus 2.5B",
+      "opis": "Minimal EN Corpus 2.5B An English-language pretraining corpus prepared for experiments with a roughly 125M-parameter GPT-2 model based on karpathy/nanoGPT.",
+      "wiersze": 2049123,
+      "rozmiar_bajtow": 3121122636,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": null,
+      "zrodla": [
+        "HuggingFaceFW/fineweb-edu",
+        "mlfoundations/dclm-baseline-1.0-parquet",
+        "togethercomputer/RedPajama-Data-1T",
+        "storytracer/LoC-PD-Books",
+        "wikimedia/wikipedia",
+        "bigcode/starcoderdata",
+        "manu/project_gutenberg",
+        "HuggingFaceH4/ultrachat_200k",
+        "open-web-math/open-web-math",
+        "HuggingFaceTB/finemath",
+        "armanc/scientific_papers",
+        "allenai/WildChat-1M",
+        "Helsinki-NLP/open_subtitles",
+        "vblagoje/cc_news",
+        "nampdn-ai/tiny-textbooks"
+      ],
+      "zmieniono": "2026-08-29T12:16:13.000Z",
+      "pobrania30d": 128,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 1024000,
+        "kolumny": [
+          "document_id",
+          "source_id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/minimal-en-corpus-2.5b",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/minimal-en-corpus-2b-v2",
+      "nazwa": "Minimal EN Corpus 2B 2.0",
+      "opis": "Minimal EN Corpus 2B 2.0 This is the corrected V2 release of Minimal EN Corpus.",
+      "wiersze": 1525213,
+      "rozmiar_bajtow": 3333716814,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": null,
+      "zrodla": [
+        "HuggingFaceFW/fineweb-edu",
+        "mlfoundations/dclm-baseline-1.0-parquet",
+        "wikimedia/wikipedia",
+        "togethercomputer/RedPajama-Data-1T",
+        "HuggingFaceTB/finemath",
+        "HuggingFaceTB/smollm-corpus",
+        "HuggingFaceTB/stack-edu",
+        "manu/project_gutenberg",
+        "allenai/peS2o",
+        "malteos/wikinews"
+      ],
+      "zmieniono": "2026-10-08T09:48:58.000Z",
+      "pobrania30d": 284,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 1024000,
+        "kolumny": [
+          "document_id",
+          "metadata_json",
+          "source_id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/minimal-en-corpus-2b-v2",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/minimal-en-corpus-5b",
+      "nazwa": "Minimal EN Corpus 5B",
+      "opis": "Minimal EN Corpus 5B An English-language pretraining corpus prepared for controlled experiments with approximately 125M-parameter GPT-2 models based on karpathy/nanoGPT.",
+      "wiersze": 3972936,
+      "rozmiar_bajtow": 6208448263,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": null,
+      "zrodla": [
+        "HuggingFaceFW/fineweb-edu",
+        "mlfoundations/dclm-baseline-1.0-parquet",
+        "togethercomputer/RedPajama-Data-1T",
+        "storytracer/LoC-PD-Books",
+        "wikimedia/wikipedia",
+        "bigcode/starcoderdata",
+        "manu/project_gutenberg",
+        "HuggingFaceH4/ultrachat_200k",
+        "open-web-math/open-web-math",
+        "HuggingFaceTB/finemath",
+        "armanc/scientific_papers",
+        "allenai/WildChat-1M",
+        "Helsinki-NLP/open_subtitles",
+        "vblagoje/cc_news",
+        "nampdn-ai/tiny-textbooks"
+      ],
+      "zmieniono": "2026-09-23T21:58:48.000Z",
+      "pobrania30d": 854,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 1536000,
+        "kolumny": [
+          "document_id",
+          "source_id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/minimal-en-corpus-5b",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/plwiki-history-rag-20260920",
+      "nazwa": "Polish Wikipedia history selection for matura RAG (CirrusSearch dump 2026-09-20)",
+      "opis": "plwiki-history-rag-20260920 The retrieval knowledge base used by team SlayerLab at the Warsaw Model Trainers hackathon (25–27 September 2026, Polish history matura).",
+      "wiersze": 0,
+      "rozmiar_bajtow": 0,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "cc-by-sa-4.0",
+      "zrodla": [],
+      "zmieniono": "2026-09-26T21:17:23.000Z",
+      "pobrania30d": 49,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/plwiki-history-rag-20260920",
+      "uwagi": [
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/polish-dynaword",
+      "nazwa": "Polish DynaWord",
+      "opis": "Polish DynaWord A continuously developed corpus of human-written Polish text, openly licensed or official, a Polish edition in the Dynaword family (Enevoldsen et al., arXiv:2508.02271).",
+      "wiersze": 3108752,
+      "rozmiar_bajtow": 6310783683,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other (per-record)",
+      "zrodla": [],
+      "zmieniono": "2026-12-10T00:55:04.000Z",
+      "pobrania30d": 3637,
+      "polubienia": 33,
+      "tokeny": {
+        "tekst": "6.65B tokens",
+        "cytat": "…) v0.2.6 stable · 3,108,752 documents · 6.65B tokens (tiktoken proxy) ·…"
+      },
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 316121,
+        "kolumny": [
+          "added",
+          "author",
+          "created",
+          "id",
+          "license",
+          "source",
+          "text",
+          "token_count"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/polish-dynaword",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/polish-dynaword-mix-extended-500M",
+      "nazwa": "BDH - Polish DynaWord Mix (Extended, ~500M tokens)",
+      "opis": "Polish DynaWord Mix — Extended (~500M tokens) Maintained by Arkadiusz Słota · SlayerLab A curated, openly-licensed Polish text corpus for language-model pretraining and research baselines.",
+      "wiersze": 14567466,
+      "rozmiar_bajtow": 956909883,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "cc-by-sa-4.0",
+      "zrodla": [],
+      "zmieniono": "2026-08-19T12:18:34.000Z",
+      "pobrania30d": 84,
+      "polubienia": 0,
+      "tokeny": {
+        "tekst": "500M tokens",
+        "cytat": "Polish DynaWord Mix — Extended (~500M tokens) Maintained by Arka…"
+      },
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 14412284,
+        "kolumny": [
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/polish-dynaword-mix-extended-500M",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/polish-dynaword-pretraining-mix",
+      "nazwa": "Polish DynaWord Pretraining Mix",
+      "opis": "Polish DynaWord Pretraining Mix A Polish-language text corpus for causal language-model pretraining, derived exclusively from Polish DynaWord.",
+      "wiersze": 9199032,
+      "rozmiar_bajtow": 5551392735,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other (mixed-source-terms)",
+      "zrodla": [
+        "SlayerLab/polish-dynaword"
+      ],
+      "zmieniono": "2026-11-09T23:12:33.000Z",
+      "pobrania30d": 505,
+      "polubienia": 0,
+      "tokeny": {
+        "tekst": "7.153B retained tokens",
+        "cytat": "…ection maps for four curriculum stages. 7.153B retained tokens · 3.955B training-t…"
+      },
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/polish-dynaword-pretraining-mix",
+      "uwagi": [
+        "statistics: HTTP 500: https://datasets-server.huggingface.co/statistics?dataset=SlayerLab%2Fpolish-dynaword-pretraining-mix&config=default&split=train"
+      ]
+    },
+    {
+      "id": "SlayerLab/slayer-1.07-pretrain",
+      "nazwa": "Slayer 1.07 continued-pretraining mix",
+      "opis": "Slayer 1.07 – continued-pretraining data Tokenized data prepared for continued pretraining of Slayer 1B from the 1.06 checkpoint (step 13848).",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-05T21:43:31.000Z",
+      "pobrania30d": 116,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-1.07-pretrain",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fslayer-1.07-pretrain",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fslayer-1.07-pretrain",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/slayer-1.08b-instruct",
+      "nazwa": "Slayer1B 1.08b Instruct SFT data (card)",
+      "opis": "Slayer1B 1.08b Instruct – supervised fine-tuning data Data card for the instruction tuning of Slayer1B 1.08b Instruct, a Polish and English conversational fine-tune of the Slayer1B 1.08b base model.",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-07T08:45:49.000Z",
+      "pobrania30d": 38,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-1.08b-instruct",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fslayer-1.08b-instruct",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fslayer-1.08b-instruct",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/slayer-1.08b-pretrain",
+      "nazwa": "Slayer1B 1.08b (experimental) continued-pretraining data (card)",
+      "opis": "Slayer1B 1.08b (experimental) – continued-pretraining data Data card for the continued pretraining of Slayer1B 1.08b from the final Slayer1B 1.07 checkpoint (step 22327), an ablation with two arms of equal length: p00 (Slayer1B 1.08b): step-by-step reasoning (mathematics, code, logic) plus…",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-07T21:55:10.000Z",
+      "pobrania30d": 30,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-1.08b-pretrain",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fslayer-1.08b-pretrain",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fslayer-1.08b-pretrain",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/slayer-corpus",
+      "nazwa": "slayer-corpus",
+      "opis": "{\"corpus\":\"Slayer PL+EN BPE-32k\",\"format\":\"uint16\",\"eot\":0,\"vocab\":32768,\"pl_tokens\":7243046893,\"en_tokens\":8058911805,\"total\":15305591216,\"tokenizer\":\"tokenizer.json\"}",
+      "wiersze": null,
+      "rozmiar_bajtow": null,
+      "jezyki": [],
+      "licencja": null,
+      "zrodla": [],
+      "zmieniono": "2026-08-17T12:33:56.000Z",
+      "pobrania30d": 52,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-corpus",
+      "uwagi": [
+        "size: HTTP 501: https://datasets-server.huggingface.co/size?dataset=SlayerLab%2Fslayer-corpus",
+        "info: HTTP 501: https://datasets-server.huggingface.co/info?dataset=SlayerLab%2Fslayer-corpus",
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/slayer-pl-8x3b",
+      "nazwa": "slayer-pl-8x3b",
+      "opis": "slayer-pl-8x3b Osiem rozłącznych polskich zbiorów treningowych, po około 3 mld tokenów każdy (łącznie około 24 mld tokenów, licznik cl100k).",
+      "wiersze": 22603122,
+      "rozmiar_bajtow": 26911412859,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-cc0-ccby-ccbysa-odcby-pd)",
+      "zrodla": [],
+      "zmieniono": "2026-08-28T16:06:02.000Z",
+      "pobrania30d": 370,
+      "polubienia": 0,
+      "tokeny": {
+        "tekst": "3 mld token",
+        "cytat": "…polskich zbiorów treningowych, po około 3 mld tokenów każdy (łącznie ok…"
+      },
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 2824787,
+        "kolumny": [
+          "classified_by",
+          "document_id",
+          "garbage",
+          "license",
+          "provenance",
+          "register",
+          "source_id",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-pl-8x3b",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/slayer-pl-logika-2b",
+      "nazwa": "Slayer PL Logika 2B",
+      "opis": "Slayer PL Logika 2B A Polish pretraining corpus focused on reasoning, logic and decision-oriented text, built for the Slayer 1B model family.",
+      "wiersze": 327219,
+      "rozmiar_bajtow": 3170997657,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-per-source)",
+      "zrodla": [],
+      "zmieniono": "2026-11-08T19:33:32.000Z",
+      "pobrania30d": 130,
+      "polubienia": 1,
+      "tokeny": {
+        "tekst": "Tokens: 1 911 918 958",
+        "cytat": "…documents in one shuffled parquet file. Tokens: 1 911 918 958 (Slayer tokenizer, i…"
+      },
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 327219,
+        "kolumny": [
+          "atrybucja",
+          "id_zrodla",
+          "licencja",
+          "rewizja_zrodla",
+          "text",
+          "tokeny",
+          "zrodlo"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer-pl-logika-2b",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/slayer1b-sft-mix-v3",
+      "nazwa": "slayer1b-sft-mix-v3",
+      "opis": "slayer1b-sft-mix-v3 Supervised fine-tuning data used to train SlayerLab/Slayer1B-1.10-Instruct-SFT-mix-v3: 91,525 train and 540 validation conversations (46.1M supervised assistant tokens) of instruction following, math, tool calling and Polish/English chat, rendered in ChatML + Hermes-style…",
+      "wiersze": 92065,
+      "rozmiar_bajtow": 239287116,
+      "jezyki": [
+        "en",
+        "pl"
+      ],
+      "licencja": "other (mixed-open-licences)",
+      "zrodla": [],
+      "zmieniono": "2026-12-11T07:19:34.000Z",
+      "pobrania30d": 89,
+      "polubienia": 1,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 91525,
+        "kolumny": [
+          "comp",
+          "id",
+          "is_tool",
+          "lang",
+          "n_calls",
+          "n_target",
+          "n_tokens",
+          "source",
+          "text"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/slayer1b-sft-mix-v3",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/sub150run-ivme-20b-v3",
+      "nazwa": "sub150run-ivme-20b-v3",
+      "opis": "Private Ivme mixture for sub-150M experiments Status: PREPARING.",
+      "wiersze": 0,
+      "rozmiar_bajtow": 0,
+      "jezyki": [
+        "en"
+      ],
+      "licencja": "other",
+      "zrodla": [],
+      "zmieniono": "2026-09-17T02:42:49.000Z",
+      "pobrania30d": 30,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": null,
+      "link": "https://huggingface.co/datasets/SlayerLab/sub150run-ivme-20b-v3",
+      "uwagi": [
+        "statistics: brak konfiguracji/podzialu w size/info"
+      ]
+    },
+    {
+      "id": "SlayerLab/technika-i-nauka",
+      "nazwa": "Technika i Nauka",
+      "opis": "Technika i Nauka Oczyszczony PII polski korpus techniczny i nauk ścisłych, scalony z czterech datasetów źródłowych.",
+      "wiersze": 19048,
+      "rozmiar_bajtow": 37497680,
+      "jezyki": [
+        "pl"
+      ],
+      "licencja": "other (per-record)",
+      "zrodla": [],
+      "zmieniono": "2026-11-08T16:42:00.000Z",
+      "pobrania30d": 126,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 17020,
+        "kolumny": [
+          "added",
+          "author",
+          "created",
+          "id",
+          "license",
+          "source",
+          "text",
+          "token_count"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/technika-i-nauka",
+      "uwagi": []
+    },
+    {
+      "id": "SlayerLab/tokenizers",
+      "nazwa": "SlayerLab Tokenizers",
+      "opis": "SlayerLab Tokenizers Normalized tokenizer artifacts collected from the contributor directories in slayerlabs/tokenizer, pinned to source commit 1a5cd2c2e4df2287b4c19b3dbf5051f5d460fdc1.",
+      "wiersze": 117,
+      "rozmiar_bajtow": 16942546,
+      "jezyki": [],
+      "licencja": "mit",
+      "zrodla": [],
+      "zmieniono": "2026-09-24T18:37:02.000Z",
+      "pobrania30d": 127,
+      "polubienia": 0,
+      "tokeny": null,
+      "statystyki": {
+        "config": "default",
+        "split": "train",
+        "przykladow": 39,
+        "kolumny": [
+          "added_tokens_count",
+          "author",
+          "bytes",
+          "decoder",
+          "format",
+          "hf_loadable",
+          "merge_count",
+          "metadata",
+          "model_type",
+          "name",
+          "normalizer",
+          "pre_tokenizer",
+          "quick_status",
+          "reported_metrics",
+          "sha256",
+          "size",
+          "source_commit",
+          "source_path",
+          "source_repo",
+          "tokenizer_json",
+          "unk_token"
+        ]
+      },
+      "link": "https://huggingface.co/datasets/SlayerLab/tokenizers",
+      "uwagi": []
+    }
+  ]
+}

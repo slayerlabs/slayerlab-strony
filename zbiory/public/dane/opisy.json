@@ -1,0 +1,122 @@
+{
+  "SlayerLab/Slayer1B-1.11-GQA-data": {
+    "pl": "Dane do douczania Slayer1B 1.11 na pytaniach o dokumenty (GQA); zbiór zawiera tylko dokumentację i metadane.",
+    "en": "Uptraining data for Slayer1B 1.11 on document questions (GQA); documentation and metadata only."
+  },
+  "SlayerLab/Slayer1B-1.12-32k-data": {
+    "pl": "Dane do wydłużenia kontekstu Slayer1B 1.12 do 32 tys. tokenów; trening zakończony.",
+    "en": "Context-extension data for Slayer1B 1.12 up to 32k tokens; training complete."
+  },
+  "SlayerLab/Slayer1B-Dataset": {
+    "pl": "Spis danych wszystkich wersji Slayer1B (1.00–1.10b): źródła, wersje, licencje i sumy kontrolne plików.",
+    "en": "Inventory of the data behind every Slayer1B version (1.00–1.10b): sources, revisions, licences, hashes."
+  },
+  "SlayerLab/dataset-team-submissions": {
+    "pl": "Otwarte polskie i angielskie teksty zgłaszane przez zespół ds. danych, po jednym źródle na katalog.",
+    "en": "Openly licensed Polish and English text submitted by the data team, one source per directory."
+  },
+  "SlayerLab/english-technical-1b": {
+    "pl": "Angielskie teksty techniczne do dalszego pretreningu Slayer1B.",
+    "en": "Consolidated English technical text for Slayer1B continued pretraining."
+  },
+  "SlayerLab/fabryka-track-polish-mix": {
+    "pl": "Pakiet polskiego korpusu używany przez track.fabryka.ai do testów potoku treningowego.",
+    "en": "Polish corpus pack used by track.fabryka.ai for training-pipeline tests."
+  },
+  "SlayerLab/fabryka-track-w-pl": {
+    "pl": "Polskie teksty, na których track.fabryka.ai liczy wskaźnik byte-PPL (oś W).",
+    "en": "Polish texts used by track.fabryka.ai to compute byte-PPL (axis W)."
+  },
+  "SlayerLab/gollem-corpus-16b-pl": {
+    "pl": "Dokładny korpus pretreningowy polskiego modelu GoLLeM v4 (250M): 16,58 mld unikalnych tokenów.",
+    "en": "Exact pretraining corpus of the Polish GoLLeM v4 model (250M): 16.58B unique tokens."
+  },
+  "SlayerLab/gollem-corpus-2b-pl": {
+    "pl": "Korpus treningowy polskiego modelu GoLLeM-110M-PL v2/v3, po którym model przeszedł dwie epoki.",
+    "en": "Training corpus of the Polish GoLLeM-110M-PL v2/v3 model, trained for two epochs."
+  },
+  "SlayerLab/gollem-v5-arcmix-9b": {
+    "pl": "Angielski korpus pretreningowy ARC-MIX 9,4B dla ścieżki wydajności małych modeli GoLLeM-v5.",
+    "en": "English ARC-MIX 9.4B pretraining corpus for the GoLLeM-v5 tiny-LM efficiency track."
+  },
+  "SlayerLab/hplt-v3-pl-cleaned": {
+    "pl": "Oczyszczony z danych osobowych polski podzbiór korpusu web HPLT v3.",
+    "en": "Cleaned, PII-gated Polish subset of the HPLT v3 web corpus."
+  },
+  "SlayerLab/hutnictwo-gornictwo-spawalnictwo-preview": {
+    "pl": "Publiczna próbka prywatnego korpusu z hutnictwa, górnictwa i spawalnictwa (po angielsku).",
+    "en": "Public sample of a private corpus on metallurgy, mining and welding (English)."
+  },
+  "SlayerLab/lojban-master": {
+    "pl": "Korpus tekstów w języku lojban; trwa przegląd praw do publikacji.",
+    "en": "Lojban text corpus; rights review in progress."
+  },
+  "SlayerLab/minimal-en-corpus-2.5b": {
+    "pl": "Angielski korpus pretreningowy do eksperymentów z modelem GPT-2 o ok. 125M parametrów.",
+    "en": "English pretraining corpus for experiments with a roughly 125M-parameter GPT-2 model."
+  },
+  "SlayerLab/minimal-en-corpus-2b-v2": {
+    "pl": "Poprawiona wersja 2.0 angielskiego korpusu Minimal EN Corpus 2B.",
+    "en": "Corrected V2 release of the English Minimal EN Corpus 2B."
+  },
+  "SlayerLab/minimal-en-corpus-5b": {
+    "pl": "Angielski korpus pretreningowy do kontrolowanych eksperymentów z modelami GPT-2 ok. 125M.",
+    "en": "English pretraining corpus for controlled experiments with ~125M-parameter GPT-2 models."
+  },
+  "SlayerLab/plwiki-history-rag-20260920": {
+    "pl": "Baza wiedzy z polskiej Wikipedii o historii do wyszukiwania (RAG) na potrzeby matury.",
+    "en": "Polish Wikipedia history knowledge base for retrieval (RAG), built for the matura exam."
+  },
+  "SlayerLab/polish-dynaword": {
+    "pl": "Stale rozwijany korpus polskich tekstów pisanych przez ludzi, otwarcie licencjonowanych lub urzędowych.",
+    "en": "Continuously developed corpus of human-written Polish text, openly licensed or official."
+  },
+  "SlayerLab/polish-dynaword-mix-extended-500M": {
+    "pl": "Wyselekcjonowany polski korpus tekstowy (~500 mln tokenów) do pretreningu i badań porównawczych.",
+    "en": "Curated Polish text corpus (~500M tokens) for pretraining and research baselines."
+  },
+  "SlayerLab/polish-dynaword-pretraining-mix": {
+    "pl": "Polski korpus do pretreningu modeli językowych, złożony wyłącznie ze zbioru Polish DynaWord.",
+    "en": "Polish text corpus for causal-LM pretraining, derived exclusively from Polish DynaWord."
+  },
+  "SlayerLab/slayer-1.07-pretrain": {
+    "pl": "Ztokenizowane dane do dalszego pretreningu Slayer 1B od punktu kontrolnego 1.06.",
+    "en": "Tokenized data for continued pretraining of Slayer 1B from the 1.06 checkpoint."
+  },
+  "SlayerLab/slayer-1.08b-instruct": {
+    "pl": "Karta danych do dostrajania instrukcyjnego Slayer1B 1.08b Instruct (rozmowy po polsku i angielsku).",
+    "en": "Data card for instruction tuning of Slayer1B 1.08b Instruct (Polish and English chat)."
+  },
+  "SlayerLab/slayer-1.08b-pretrain": {
+    "pl": "Karta danych do dalszego pretreningu Slayer1B 1.08b z punktu 1.07 (ablacja dwóch ramion).",
+    "en": "Data card for continued pretraining of Slayer1B 1.08b from 1.07 (two-arm ablation)."
+  },
+  "SlayerLab/slayer-corpus": {
+    "pl": "Ztokenizowany korpus Slayer PL+EN (BPE-32k): 7,24 mld tokenów polskich i 8,06 mld angielskich.",
+    "en": "Tokenized Slayer PL+EN corpus (BPE-32k): 7.24B Polish and 8.06B English tokens."
+  },
+  "SlayerLab/slayer-pl-8x3b": {
+    "pl": "Osiem rozłącznych polskich zbiorów treningowych po ok. 3 mld tokenów (razem ok. 24 mld).",
+    "en": "Eight disjoint Polish training sets of ~3B tokens each (~24B tokens in total)."
+  },
+  "SlayerLab/slayer-pl-logika-2b": {
+    "pl": "Polski korpus pretreningowy z tekstami o rozumowaniu, logice i podejmowaniu decyzji.",
+    "en": "Polish pretraining corpus focused on reasoning, logic and decision-oriented text."
+  },
+  "SlayerLab/slayer1b-sft-mix-v3": {
+    "pl": "Dane do dostrajania instrukcyjnego Slayer1B 1.10: 91 525 rozmów (matematyka, narzędzia, czat PL/EN).",
+    "en": "Instruction-tuning data for Slayer1B 1.10: 91,525 conversations (math, tools, PL/EN chat)."
+  },
+  "SlayerLab/sub150run-ivme-20b-v3": {
+    "pl": "Prywatna mieszanka Ivme do eksperymentów z modelami poniżej 150M parametrów; w przygotowaniu.",
+    "en": "Private Ivme mixture for sub-150M experiments; in preparation."
+  },
+  "SlayerLab/technika-i-nauka": {
+    "pl": "Oczyszczony z danych osobowych polski korpus techniczny i nauk ścisłych z czterech źródeł.",
+    "en": "PII-cleaned Polish technical and science corpus merged from four source datasets."
+  },
+  "SlayerLab/tokenizers": {
+    "pl": "Ujednolicone tokenizatory SlayerLab z katalogów współtwórców, przypięte do jednego commita.",
+    "en": "Normalized SlayerLab tokenizer artifacts from contributor directories, pinned to one commit."
+  }
+}

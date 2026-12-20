@@ -1,0 +1,297 @@
+:root {
+  --tlo: #f7f6f2;
+  --tekst: #1c1f23;
+  --przygaszony: #4f565e;
+  --linia: #d9d4ca;
+  --akcent: #1f5f54;
+  --akcent-tlo: #e4edea;
+  --ostrzezenie: #7a352a;
+  --ostrzezenie-tlo: #f3e6e2;
+  --karta: #ffffff;
+  --tokenizery: #2f5d8a;
+  --modele: #6b4f8a;
+  --benchmarki: #2a7a6a;
+  --matematyka: #9a6b2f;
+  --linker: #8a4f6b;
+  --prawo: #5d6b2f;
+  --ocr: #6b5d2f;
+  --promien: 10px;
+  --odstep: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 920px;
+  padding: 16px 16px 48px;
+  background: var(--tlo);
+  color: var(--tekst);
+  font: 16px/1.55 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 4vw + 1rem, 2.1rem);
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 1.12rem;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--linia);
+}
+
+h3 {
+  font-size: 1.02rem;
+}
+
+a {
+  color: var(--akcent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--akcent);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--karta);
+  padding: 8px 12px;
+}
+
+.skip:focus {
+  left: 8px;
+  top: 8px;
+  z-index: 10;
+}
+
+.naglowek {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 20px;
+}
+
+.podtytul {
+  margin: 6px 0 0;
+  color: var(--przygaszony);
+}
+
+.znacznik {
+  margin: 0;
+  color: var(--przygaszony);
+  font-size: 0.9rem;
+}
+
+.sekcja {
+  margin: 0 0 28px;
+}
+
+.filtry {
+  background: var(--karta);
+  border: 1px solid var(--linia);
+  border-radius: var(--promien);
+  padding: 16px;
+}
+
+.pola {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.pole {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: var(--przygaszony);
+}
+
+.pole input[type="search"],
+.pole select {
+  font: inherit;
+  color: var(--tekst);
+  background: var(--tlo);
+  border: 1px solid var(--linia);
+  border-radius: 8px;
+  padding: 8px 10px;
+  min-height: 40px;
+}
+
+.pole-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding-bottom: 8px;
+}
+
+.pole-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--akcent);
+}
+
+.filtr {
+  margin: 12px 0 0;
+  color: var(--przygaszony);
+  font-size: 0.92rem;
+}
+
+.wpisy {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.wpis {
+  background: var(--karta);
+  border: 1px solid var(--linia);
+  border-left: 4px solid var(--linia);
+  border-radius: var(--promien);
+  padding: 16px 18px;
+}
+
+.wpis[data-wynik="tak"] {
+  border-left-color: var(--akcent);
+}
+
+.wpis[data-wynik="nie"] {
+  border-left-color: var(--ostrzezenie);
+}
+
+.wpis[data-wynik="nie wiadomo"] {
+  border-left-color: var(--matematyka);
+}
+
+.wpis-naglowek {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.wpis-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--przygaszony);
+}
+
+.etykieta {
+  border: 1px solid var(--linia);
+  border-radius: 999px;
+  padding: 1px 8px;
+  background: var(--tlo);
+}
+
+.etykieta[data-dziedzina="tokenizery"] { color: var(--tokenizery); border-color: currentColor; }
+.etykieta[data-dziedzina="modele"] { color: var(--modele); border-color: currentColor; }
+.etykieta[data-dziedzina="benchmarki"] { color: var(--benchmarki); border-color: currentColor; }
+.etykieta[data-dziedzina="matematyka"] { color: var(--matematyka); border-color: currentColor; }
+.etykieta[data-dziedzina="linker"] { color: var(--linker); border-color: currentColor; }
+.etykieta[data-dziedzina="prawo"] { color: var(--prawo); border-color: currentColor; }
+.etykieta[data-dziedzina="ocr"] { color: var(--ocr); border-color: currentColor; }
+
+.werdykt {
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 1px 9px;
+}
+
+.werdykt[data-wynik="tak"] {
+  color: var(--akcent);
+  background: var(--akcent-tlo);
+}
+
+.werdykt[data-wynik="nie"] {
+  color: var(--ostrzezenie);
+  background: var(--ostrzezenie-tlo);
+}
+
+.werdykt[data-wynik="nie wiadomo"] {
+  color: var(--matematyka);
+  background: #f3ecdf;
+}
+
+.wpis dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 14px;
+  margin: 0;
+}
+
+.wpis dt {
+  color: var(--przygaszony);
+  font-size: 0.88rem;
+  padding-top: 2px;
+}
+
+.wpis dd {
+  margin: 0;
+}
+
+.wpis .dowod {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+}
+
+.pusto {
+  color: var(--przygaszony);
+  padding: 12px 0;
+}
+
+.stopka {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid var(--linia);
+  color: var(--przygaszony);
+  font-size: 0.9rem;
+}
+
+.stopka p {
+  margin: 4px 0;
+}
+
+@media (max-width: 560px) {
+  .wpis dl {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .wpis dt {
+    padding-top: 8px;
+  }
+}

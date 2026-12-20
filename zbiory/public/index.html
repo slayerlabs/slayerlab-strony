@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <!-- Strona działa w ramce Hugging Face: odnośniki muszą otwierać nową kartę. -->
+  <base target="_blank">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlayerLab: z czego uczą się modele</title>
+  <meta name="description" content="Statystyki publicznych zbiorów treningowych SlayerLab z Hugging Face: liczba wierszy, rozmiar, języki, licencja, źródła, pobrania.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#glowna" target="_self">Przejdź do treści</a>
+  <header class="naglowek">
+    <div class="naglowek-tekst">
+      <h1 id="tytul">SlayerLab: z czego uczą się modele</h1>
+      <p class="podtytul" id="podtytul"></p>
+    </div>
+    <div class="jezyk" role="group" aria-label="Język strony">
+      <button type="button" id="jezyk-pl" class="wybrany" aria-pressed="true">Polski</button>
+      <button type="button" id="jezyk-en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <main id="glowna">
+    <p class="komunikat" id="komunikat" hidden></p>
+    <noscript><p class="komunikat">Strona wymaga włączonego JavaScriptu. / This page needs JavaScript enabled.</p></noscript>
+    <div id="tresc"></div>
+  </main>
+
+  <footer class="stopka">
+    <p id="stopka-autor">Autor: <a href="https://github.com/adgr3" rel="noopener">adgr3 (GitHub)</a>, <a href="https://huggingface.co/adegier" rel="noopener">adegier (Hugging Face)</a>. <a href="https://github.com/slayerlabs/slayerlab-strony" rel="noopener">Kod strony / Source code</a></p>
+    <p id="stopka-tlumaczenie" hidden>Data comes only from public Hugging Face pages</p>
+    <p id="stopka-dane"></p>
+    <p><a href="https://huggingface.co/SlayerLab" rel="noopener">huggingface.co/SlayerLab</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

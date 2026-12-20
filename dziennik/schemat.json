@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dziennik eksperymentów SlayerLab",
+  "description": "Schemat pliku dziennik.json. Opisuje wpis jednego eksperymentu: pytanie, metodę, wynik z liczbą i niepewnością, wniosek i werdykt.",
+  "type": "object",
+  "required": ["wersja", "ostatnia_zmiana", "opis", "wpisy"],
+  "additionalProperties": false,
+  "properties": {
+    "wersja": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+$"
+    },
+    "ostatnia_zmiana": {
+      "type": "string",
+      "format": "date"
+    },
+    "opis": {
+      "type": "string",
+      "minLength": 20
+    },
+    "wpisy": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/wpis"
+      }
+    }
+  },
+  "$defs": {
+    "wpis": {
+      "type": "object",
+      "required": [
+        "id", "data", "tytul", "dziedzina", "pytanie", "co_zrobiono",
+        "wynik", "niepewnosc", "wniosek", "udalo_sie", "publiczny_dowod"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$",
+          "description": "Data i krótka nazwa, np. 2026-12-19-tkx23-pomiar."
+        },
+        "data": {
+          "type": "string",
+          "format": "date"
+        },
+        "tytul": {
+          "type": "string",
+          "minLength": 5
+        },
+        "dziedzina": {
+          "type": "string",
+          "enum": ["tokenizery", "modele", "benchmarki", "matematyka", "linker", "prawo", "ocr"]
+        },
+        "pytanie": {
+          "type": "string",
+          "minLength": 10
+        },
+        "co_zrobiono": {
+          "type": "string",
+          "minLength": 10
+        },
+        "wynik": {
+          "type": "string",
+          "minLength": 5,
+          "description": "Wynik z liczbą, dosłownie ze źródła."
+        },
+        "niepewnosc": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Przedział ufności, błąd standardowy albo słowo brak."
+        },
+        "wniosek": {
+          "type": "string",
+          "minLength": 5
+        },
+        "udalo_sie": {
+          "type": "string",
+          "enum": ["tak", "nie", "nie wiadomo"],
+          "description": "tak = wynik rozstrzygnięty, nie = wynik negatywny, nie wiadomo = nierozstrzygnięte."
+        },
+        "publiczny_dowod": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Link do publicznego dowodu (https), jeśli istnieje; inaczej null."
+        }
+      }
+    }
+  }
+}

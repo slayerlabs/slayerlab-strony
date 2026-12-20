@@ -1,0 +1,41 @@
+[
+  {
+    "id": "SlayerLab/Slayer1B-1.12",
+    "author": "SlayerLab",
+    "private": false,
+    "createdAt": "2026-11-20T10:00:00.000Z",
+    "lastModified": "2026-12-03T23:08:10.000Z",
+    "downloads": 421,
+    "likes": 12,
+    "siblings": [
+      { "rfilename": "README.md" },
+      { "rfilename": "config.json" }
+    ]
+  },
+  {
+    "id": "SlayerLab/SlayLiq-v2-1.7B-checkpoints",
+    "author": "SlayerLab",
+    "private": false,
+    "createdAt": "2026-11-02T08:00:00.000Z",
+    "lastModified": "2026-12-14T17:34:06.000Z",
+    "downloads": 0,
+    "likes": 1,
+    "siblings": [
+      { "rfilename": "logs/events.jsonl" },
+      { "rfilename": "logs/train.log" },
+      { "rfilename": "points/ckpt_step_00004100.pt" },
+      { "rfilename": "points/ckpt_step_00066218.pt" },
+      { "rfilename": "resume/ckpt.pt" }
+    ]
+  },
+  {
+    "id": "SlayerLab/projekt-wewnetrzny",
+    "author": "SlayerLab",
+    "private": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "lastModified": "2026-12-15T10:00:00.000Z",
+    "downloads": 0,
+    "likes": 0,
+    "siblings": []
+  }
+]
